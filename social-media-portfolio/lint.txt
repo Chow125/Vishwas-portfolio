@@ -1,0 +1,19 @@
+
+> social-media-portfolio@0.1.0 lint
+> eslint
+
+
+C:\Users\manoj\Desktop\vishu\social-media-portfolio\src\components\layout\Navbar.tsx
+  62:16  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\manoj\Desktop\vishu\social-media-portfolio\src\components\sections\AboutSection.tsx
+  44:17   warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  90:164  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+
+C:\Users\manoj\Desktop\vishu\social-media-portfolio\src\components\sections\ContactSection.tsx
+  21:39   error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  27:101  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+G£û 5 problems (4 errors, 1 warning)
+
+

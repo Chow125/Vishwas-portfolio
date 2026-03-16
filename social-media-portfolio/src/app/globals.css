@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-dark-100: #0d0d0d;
+  --color-dark-200: #151515;
+  --color-dark-300: #1f1f1f;
+  
+  --color-youtube-start: #ff0000;
+  --color-youtube-mid: #ff4d6d;
+  --color-youtube-end: #7b2cbf;
+  
+  --color-cyan-start: #0066ff;
+  --color-cyan-end: #00e5ff;
+}
+
+body {
+  background-color: var(--color-dark-100);
+  color: white;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for webkit to match dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-dark-100);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-dark-300);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-youtube-mid);
+}
